@@ -1,0 +1,40 @@
+{
+  "timestamp": "2026-12-07T02:53:07.417Z",
+  "manifests": [
+    {
+      "manifest": "assets/manifest.json",
+      "entries": 36,
+      "ready": 36,
+      "blocked": 0,
+      "filesPresent": 36
+    },
+    {
+      "manifest": "PRODUCTION_3D_ASSET_MANIFEST.json",
+      "entries": 6,
+      "ready": 6,
+      "blocked": 0,
+      "filesPresent": 6
+    },
+    {
+      "manifest": "assets/audio/audio-manifest.json",
+      "entries": 88,
+      "ready": 58,
+      "blocked": 30,
+      "filesPresent": 58
+    },
+    {
+      "manifest": "assets/characters/player/CHARACTER_MANIFEST.json",
+      "entries": 1,
+      "ready": 1,
+      "blocked": 0,
+      "filesPresent": 1,
+      "bones": 54
+    }
+  ],
+  "totalEntries": 131,
+  "filesVerified": 101,
+  "errorsCount": 0,
+  "warningsCount": 0,
+  "errors": [],
+  "warnings": []
+}
